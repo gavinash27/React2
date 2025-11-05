@@ -1,0 +1,56 @@
+h1{
+  color: blue;
+  text-align: center;
+  font-size: 40px;
+  margin: 100px;
+}
+body{
+  background-color: lightgrey;
+}
+div{
+  border: px solid black;
+  margin: 10px;
+  padding: 0px;
+  background-color: white;
+}
+
+button{
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 20px;
+  margin: 20px;
+}
+button:hover{
+  background-color: green;
+  cursor: pointer;
+}
+button:active{
+  background-color: red;
+}
+button:disabled{
+  background-color: grey;
+  cursor: not-allowed;
+}
+button:disabled:hover{
+  background-color: grey;
+  cursor: not-allowed;
+}
+button:disabled:active{
+  background-color: grey;
+  cursor: not-allowed;
+}
+button:focus{
+  outline: none;
+  box-shadow: 0 0 5px blue;
+}
+#username{
+  margin-left: 86px;
+}
+#email{
+  margin-left: 112px;
+}
+#password{
+  margin-left: 90px;
+}
